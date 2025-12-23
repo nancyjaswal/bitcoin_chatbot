@@ -1,0 +1,4 @@
+streamlit==1.36.0
+ccxt==4.3.74
+pandas==2.2.2
+numpy==1.26.4
